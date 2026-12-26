@@ -154,7 +154,7 @@ namespace F1Start
 
             durum = OyunDurumu.Sonuc;
 
-
+            if (denemeNo == 5) OyunuBitir();
         }
 
         private void TepkiyiOlc()
@@ -179,28 +179,26 @@ namespace F1Start
             lblDurum.Text = "Devam etmek için bas.";
             durum = OyunDurumu.Sonuc;
             btnBaslat.Text = "DEVAM";
+
+            if (denemeNo == 5) OyunuBitir();
         }
 
         private void SonrakiDeneme()
         {
-            if(denemeNo==5)
-            {
-                db.OyunKaydet(KullaniciId, Seviye, toplamPuan, denemeler);
-                OyunBitti?.Invoke(this, toplamPuan);
-                durum = OyunDurumu.Bitti;
-                lblDurum.Text = $"Oyun bitti! Toplam puan: {toplamPuan}";
-                btnBaslat.Text = "BİTTİ";
-                return;
-            }
-            else
-            {
-                denemeNo++;
-                lblDurum.Text = denemeNo + $".Deneme. {5 -denemeNo} hakkın kaldı!";
-                lblSonuc.Text = "";
-                btnBaslat.Text = "BAŞLAT";
-                durum = OyunDurumu.Hazir;
+            denemeNo++;
+            lblDurum.Text = denemeNo + $".Deneme. {5 -denemeNo} hakkın kaldı!";
+            lblSonuc.Text = "";
+            btnBaslat.Text = "BAŞLAT";
+            durum = OyunDurumu.Hazir;
+        }
 
-            }
+        private void OyunuBitir()
+        {
+            db.OyunKaydet(KullaniciId, Seviye, toplamPuan, denemeler);
+            OyunBitti?.Invoke(this, toplamPuan);
+            durum = OyunDurumu.Bitti;
+            lblDurum.Text = $"Oyun bitti! Toplam puan: {toplamPuan}";
+            btnBaslat.Text = "BİTTİ";
         }
 
         private void IptalBasildi()
@@ -226,6 +224,8 @@ namespace F1Start
             lblDurum.Text = "Devam etmek için bas.";
             btnBaslat.Text = "DEVAM";
             durum = OyunDurumu.Sonuc;
+
+            if (denemeNo == 5) OyunuBitir();
         }
 
         private void tmrIsik_Tick(object sender, EventArgs e)

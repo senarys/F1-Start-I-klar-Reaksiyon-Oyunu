@@ -29,6 +29,8 @@ namespace F1Start
             if (liste.Count==0)
             {
                 lblOrtalama.Text = "Henüz deneme yok";
+                lblEnIyi.Text = "En iyi: -";
+                lblDenemeSayisi.Text = "Deneme sayısı: 0";
                 return;
             }
 
@@ -59,7 +61,7 @@ namespace F1Start
 
             lblOrtalama.Text = $"Ortalama Tepki Süresi: {ortalama.ToString()} ms";
             lblEnIyi.Text = $"En İyi Tepki Süresi: {enIyi.ToString()} ms";
-            lblDenemeSayisi.Text = $"Deneme Süresi: {liste.Count.ToString()} ms";
+            lblDenemeSayisi.Text = $"Deneme sayısı: {liste.Count}";
 
         }
 
