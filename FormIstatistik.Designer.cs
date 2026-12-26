@@ -1,0 +1,142 @@
+﻿namespace F1Start
+{
+    partial class FormIstatistik
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea4 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend4 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series4 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            this.chartTepki = new System.Windows.Forms.DataVisualization.Charting.Chart();
+            this.lblOrtalama = new System.Windows.Forms.Label();
+            this.lblEnIyi = new System.Windows.Forms.Label();
+            this.lblDenemeSayisi = new System.Windows.Forms.Label();
+            this.cmbSeviye = new System.Windows.Forms.ComboBox();
+            this.dgvSkorlar = new System.Windows.Forms.DataGridView();
+            ((System.ComponentModel.ISupportInitialize)(this.chartTepki)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvSkorlar)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // chartTepki
+            // 
+            chartArea4.Name = "ChartArea1";
+            this.chartTepki.ChartAreas.Add(chartArea4);
+            legend4.Name = "Legend1";
+            this.chartTepki.Legends.Add(legend4);
+            this.chartTepki.Location = new System.Drawing.Point(12, 12);
+            this.chartTepki.Name = "chartTepki";
+            series4.ChartArea = "ChartArea1";
+            series4.Legend = "Legend1";
+            series4.Name = "Series1";
+            this.chartTepki.Series.Add(series4);
+            this.chartTepki.Size = new System.Drawing.Size(860, 320);
+            this.chartTepki.TabIndex = 0;
+            this.chartTepki.Text = "chart1";
+            // 
+            // lblOrtalama
+            // 
+            this.lblOrtalama.AutoSize = true;
+            this.lblOrtalama.Location = new System.Drawing.Point(86, 367);
+            this.lblOrtalama.Name = "lblOrtalama";
+            this.lblOrtalama.Size = new System.Drawing.Size(74, 16);
+            this.lblOrtalama.TabIndex = 1;
+            this.lblOrtalama.Text = "Denemeler";
+            // 
+            // lblEnIyi
+            // 
+            this.lblEnIyi.AutoSize = true;
+            this.lblEnIyi.Location = new System.Drawing.Point(222, 367);
+            this.lblEnIyi.Name = "lblEnIyi";
+            this.lblEnIyi.Size = new System.Drawing.Size(39, 16);
+            this.lblEnIyi.TabIndex = 2;
+            this.lblEnIyi.Text = "En İyi";
+            // 
+            // lblDenemeSayisi
+            // 
+            this.lblDenemeSayisi.AutoSize = true;
+            this.lblDenemeSayisi.Location = new System.Drawing.Point(362, 367);
+            this.lblDenemeSayisi.Name = "lblDenemeSayisi";
+            this.lblDenemeSayisi.Size = new System.Drawing.Size(99, 16);
+            this.lblDenemeSayisi.TabIndex = 3;
+            this.lblDenemeSayisi.Text = "Deneme Sayısı";
+            // 
+            // cmbSeviye
+            // 
+            this.cmbSeviye.FormattingEnabled = true;
+            this.cmbSeviye.Location = new System.Drawing.Point(525, 367);
+            this.cmbSeviye.Name = "cmbSeviye";
+            this.cmbSeviye.Size = new System.Drawing.Size(121, 24);
+            this.cmbSeviye.TabIndex = 4;
+            this.cmbSeviye.SelectedIndexChanged += new System.EventHandler(this.cmbSeviye_SelectedIndexChanged);
+            // 
+            // dgvSkorlar
+            // 
+            this.dgvSkorlar.AllowUserToAddRows = false;
+            this.dgvSkorlar.AllowUserToDeleteRows = false;
+            this.dgvSkorlar.AllowUserToOrderColumns = true;
+            this.dgvSkorlar.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvSkorlar.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvSkorlar.Location = new System.Drawing.Point(12, 420);
+            this.dgvSkorlar.Name = "dgvSkorlar";
+            this.dgvSkorlar.ReadOnly = true;
+            this.dgvSkorlar.RowHeadersWidth = 51;
+            this.dgvSkorlar.RowTemplate.Height = 24;
+            this.dgvSkorlar.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvSkorlar.Size = new System.Drawing.Size(860, 230);
+            this.dgvSkorlar.TabIndex = 5;
+            // 
+            // FormIstatistik
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(882, 653);
+            this.Controls.Add(this.dgvSkorlar);
+            this.Controls.Add(this.cmbSeviye);
+            this.Controls.Add(this.lblDenemeSayisi);
+            this.Controls.Add(this.lblEnIyi);
+            this.Controls.Add(this.lblOrtalama);
+            this.Controls.Add(this.chartTepki);
+            this.Name = "FormIstatistik";
+            this.Text = "FormIstatistik";
+            this.Load += new System.EventHandler(this.FormIstatistik_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.chartTepki)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvSkorlar)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.DataVisualization.Charting.Chart chartTepki;
+        private System.Windows.Forms.Label lblOrtalama;
+        private System.Windows.Forms.Label lblEnIyi;
+        private System.Windows.Forms.Label lblDenemeSayisi;
+        private System.Windows.Forms.ComboBox cmbSeviye;
+        private System.Windows.Forms.DataGridView dgvSkorlar;
+    }
+}
