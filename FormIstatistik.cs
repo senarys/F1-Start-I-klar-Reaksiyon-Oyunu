@@ -68,6 +68,7 @@ namespace F1Start
 
         private void FormIstatistik_Load(object sender, EventArgs e)
         {
+            MinimumSize = Size;
             GrafikDoldur();
             cmbSeviye.Items.Add("Seviye 1");
             cmbSeviye.Items.Add("Seviye 2");
@@ -80,6 +81,11 @@ namespace F1Start
             dgvSkorlar.DataSource = db.EnIyiSkorlar(cmbSeviye.SelectedIndex + 1);
             foreach (DataGridViewColumn sutun in dgvSkorlar.Columns)
                 sutun.SortMode = DataGridViewColumnSortMode.NotSortable;
+        }
+
+        private void btnGeri_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }

@@ -22,6 +22,7 @@ namespace F1Start
 
         private void Form1_Load(object sender, EventArgs e)
         {
+            MinimumSize = Size;
 
         }
 

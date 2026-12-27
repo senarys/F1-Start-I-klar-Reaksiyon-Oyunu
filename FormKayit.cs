@@ -19,6 +19,11 @@ namespace F1Start
             Tema.Uygula(this);
         }
 
+        private void FormKayit_Load(object sender, EventArgs e)
+        {
+            MinimumSize = Size;
+        }
+
         private void btnKayit_Click(object sender, EventArgs e)
         {
             if(string.IsNullOrWhiteSpace(txtKullaniciAdi.Text))
@@ -44,6 +49,11 @@ namespace F1Start
                 this.Close();
             }
 
+        }
+
+        private void btnGeri_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }

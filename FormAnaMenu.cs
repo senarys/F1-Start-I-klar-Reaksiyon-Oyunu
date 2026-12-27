@@ -26,6 +26,7 @@ namespace F1Start
 
         private void FormAnaMenu_Load(object sender, EventArgs e)
         {
+            MinimumSize = Size;
             lblHosgeldin.Text = "Hoşgeldin" +" "+kullaniciAdi+",";
         }
 

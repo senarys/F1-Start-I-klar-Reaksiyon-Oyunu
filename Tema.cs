@@ -63,7 +63,7 @@ namespace F1Start
             return new Font("Segoe UI", boyut, stil);
         }
 
-        // Label ve Button, dosyadan yüklenen fontu yalnızca GDI+ ile doğru çizer.
+        // Label'lar dosyadan yüklenen fontu GDI+ ile çiziyor.
         private static bool OzelFontMu(Font font)
         {
             return font.FontFamily.Name != "Segoe UI";
@@ -130,7 +130,8 @@ namespace F1Start
             buton.BackColor = Vurgu;
             buton.ForeColor = Yazi;
             buton.Font = KalinFont;
-            buton.UseCompatibleTextRendering = OzelFontMu(KalinFont);
+            // GDI+ bu boyutta "i" harfinin noktasını gövdeye yapıştırıyor, butonlar GDI ile çiziliyor.
+            buton.UseCompatibleTextRendering = false;
         }
 
         private static void EtiketBoya(Label etiket)

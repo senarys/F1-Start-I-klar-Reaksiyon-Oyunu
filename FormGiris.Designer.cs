@@ -40,6 +40,7 @@
             // lblBaslik
             // 
             this.lblBaslik.AutoSize = false;
+            this.lblBaslik.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.lblBaslik.Location = new System.Drawing.Point(0, 50);
             this.lblBaslik.Name = "lblBaslik";
             this.lblBaslik.Size = new System.Drawing.Size(800, 60);
@@ -50,6 +51,7 @@
             // lblKullaniciAdi
             // 
             this.lblKullaniciAdi.AutoSize = false;
+            this.lblKullaniciAdi.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.lblKullaniciAdi.Location = new System.Drawing.Point(200, 150);
             this.lblKullaniciAdi.Name = "lblKullaniciAdi";
             this.lblKullaniciAdi.Size = new System.Drawing.Size(130, 30);
@@ -59,6 +61,7 @@
             // 
             // txtKullaniciAdi
             // 
+            this.txtKullaniciAdi.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtKullaniciAdi.Location = new System.Drawing.Point(340, 151);
             this.txtKullaniciAdi.Name = "txtKullaniciAdi";
             this.txtKullaniciAdi.Size = new System.Drawing.Size(250, 22);
@@ -67,6 +70,7 @@
             // lblSifre
             // 
             this.lblSifre.AutoSize = false;
+            this.lblSifre.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.lblSifre.Location = new System.Drawing.Point(200, 200);
             this.lblSifre.Name = "lblSifre";
             this.lblSifre.Size = new System.Drawing.Size(130, 30);
@@ -76,6 +80,7 @@
             // 
             // txtSifre
             // 
+            this.txtSifre.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtSifre.Location = new System.Drawing.Point(340, 201);
             this.txtSifre.Name = "txtSifre";
             this.txtSifre.PasswordChar = '*';
@@ -84,6 +89,7 @@
             // 
             // btnGiris
             // 
+            this.btnGiris.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.btnGiris.Location = new System.Drawing.Point(230, 275);
             this.btnGiris.Name = "btnGiris";
             this.btnGiris.Size = new System.Drawing.Size(160, 45);
@@ -94,6 +100,7 @@
             // 
             // btn_Kayit
             // 
+            this.btn_Kayit.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.btn_Kayit.Location = new System.Drawing.Point(410, 275);
             this.btn_Kayit.Name = "btn_Kayit";
             this.btn_Kayit.Size = new System.Drawing.Size(160, 45);
@@ -114,8 +121,8 @@
             this.Controls.Add(this.txtKullaniciAdi);
             this.Controls.Add(this.lblKullaniciAdi);
             this.Controls.Add(this.lblBaslik);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Sizable;
+            this.MaximizeBox = true;
             this.Name = "FormGiris";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "F1 Start - Giriş";

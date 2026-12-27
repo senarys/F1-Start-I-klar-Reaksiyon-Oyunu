@@ -76,6 +76,7 @@ namespace F1Start
 
         private void FormOyun_Load(object sender, EventArgs e)
         {
+            MinimumSize = Size;
 
         }
 
@@ -92,6 +93,50 @@ namespace F1Start
             {
                 OyuncuBasti();
             }
+        }
+
+
+
+        private void btnGeri_Click(object sender, EventArgs e)
+        {
+            bool denemeYok = durum == OyunDurumu.Hazir && denemeler.Count == 0;
+            if (denemeYok || durum == OyunDurumu.Bitti)
+            {
+                this.Close();
+                return;
+            }
+
+            // Soru açıkken oyun ilerlemesin ve geçen süre tepkiye eklenmesin.
+            bool zamanlayiciCalisiyordu = tmrIsik.Enabled;
+            bool kronometreCalisiyordu = kronometre.IsRunning;
+            tmrIsik.Stop();
+            kronometre.Stop();
+
+            // Varsayılan "Hayır": refleksle basılan Space oyundan çıkarmasın.
+            DialogResult cevap = MessageBox.Show(
+                "Oyun yarıda kalacak ve kaydedilmeyecek. Çıkmak istiyor musun?",
+                "F1 Start",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question,
+                MessageBoxDefaultButton.Button2);
+
+            if (cevap == DialogResult.Yes)
+            {
+                this.Close();
+                return;
+            }
+
+            if (zamanlayiciCalisiyordu) tmrIsik.Start();
+            if (kronometreCalisiyordu) kronometre.Start();
+
+            // CancelButton olduğu için form kendiliğinden kapanmasın.
+            this.DialogResult = DialogResult.None;
+        }
+
+        // Fareyle tıklanınca odak btnGeri'de kalmasın, yoksa Space onu tıklar.
+        private void btnGeri_MouseUp(object sender, MouseEventArgs e)
+        {
+            this.ActiveControl = btnBaslat;
         }
 
 

@@ -128,6 +128,7 @@
             // lblHosgeldin
             // 
             this.lblHosgeldin.AutoSize = false;
+            this.lblHosgeldin.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.lblHosgeldin.Location = new System.Drawing.Point(0, 130);
             this.lblHosgeldin.Name = "lblHosgeldin";
             this.lblHosgeldin.Size = new System.Drawing.Size(800, 50);
@@ -138,6 +139,7 @@
             // lblSonSkor
             // 
             this.lblSonSkor.AutoSize = false;
+            this.lblSonSkor.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.lblSonSkor.Location = new System.Drawing.Point(0, 195);
             this.lblSonSkor.Name = "lblSonSkor";
             this.lblSonSkor.Size = new System.Drawing.Size(800, 35);
@@ -150,8 +152,8 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Sizable;
+            this.MaximizeBox = true;
             this.Controls.Add(this.lblSonSkor);
             this.Controls.Add(this.lblHosgeldin);
             this.Controls.Add(this.menuStrip1);
