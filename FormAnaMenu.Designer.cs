@@ -127,33 +127,40 @@
             // 
             // lblHosgeldin
             // 
-            this.lblHosgeldin.AutoSize = true;
-            this.lblHosgeldin.Location = new System.Drawing.Point(12, 28);
+            this.lblHosgeldin.AutoSize = false;
+            this.lblHosgeldin.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.lblHosgeldin.Location = new System.Drawing.Point(0, 130);
             this.lblHosgeldin.Name = "lblHosgeldin";
-            this.lblHosgeldin.Size = new System.Drawing.Size(44, 16);
+            this.lblHosgeldin.Size = new System.Drawing.Size(800, 50);
             this.lblHosgeldin.TabIndex = 1;
             this.lblHosgeldin.Text = "label1";
+            this.lblHosgeldin.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // lblSonSkor
             // 
-            this.lblSonSkor.AutoSize = true;
-            this.lblSonSkor.Location = new System.Drawing.Point(15, 59);
+            this.lblSonSkor.AutoSize = false;
+            this.lblSonSkor.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.lblSonSkor.Location = new System.Drawing.Point(0, 195);
             this.lblSonSkor.Name = "lblSonSkor";
-            this.lblSonSkor.Size = new System.Drawing.Size(154, 16);
+            this.lblSonSkor.Size = new System.Drawing.Size(800, 35);
             this.lblSonSkor.TabIndex = 2;
             this.lblSonSkor.Text = "Henüz Oyun Oynanmadı.";
+            this.lblSonSkor.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // FormAnaMenu
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Sizable;
+            this.MaximizeBox = true;
             this.Controls.Add(this.lblSonSkor);
             this.Controls.Add(this.lblHosgeldin);
             this.Controls.Add(this.menuStrip1);
             this.MainMenuStrip = this.menuStrip1;
             this.Name = "FormAnaMenu";
-            this.Text = "FormAnaMenu";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "F1 Start";
             this.Load += new System.EventHandler(this.FormAnaMenu_Load);
             this.menuStrip1.ResumeLayout(false);
             this.menuStrip1.PerformLayout();

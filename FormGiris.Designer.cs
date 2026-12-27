@@ -39,51 +39,60 @@
             // 
             // lblBaslik
             // 
-            this.lblBaslik.AutoSize = true;
-            this.lblBaslik.Location = new System.Drawing.Point(390, 55);
+            this.lblBaslik.AutoSize = false;
+            this.lblBaslik.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.lblBaslik.Location = new System.Drawing.Point(0, 50);
             this.lblBaslik.Name = "lblBaslik";
-            this.lblBaslik.Size = new System.Drawing.Size(52, 16);
+            this.lblBaslik.Size = new System.Drawing.Size(800, 60);
             this.lblBaslik.TabIndex = 0;
             this.lblBaslik.Text = "F1 Start";
+            this.lblBaslik.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // lblKullaniciAdi
             // 
-            this.lblKullaniciAdi.AutoSize = true;
-            this.lblKullaniciAdi.Location = new System.Drawing.Point(335, 117);
+            this.lblKullaniciAdi.AutoSize = false;
+            this.lblKullaniciAdi.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.lblKullaniciAdi.Location = new System.Drawing.Point(200, 150);
             this.lblKullaniciAdi.Name = "lblKullaniciAdi";
-            this.lblKullaniciAdi.Size = new System.Drawing.Size(82, 16);
+            this.lblKullaniciAdi.Size = new System.Drawing.Size(130, 30);
             this.lblKullaniciAdi.TabIndex = 1;
             this.lblKullaniciAdi.Text = "Kullanıcı Adı:";
+            this.lblKullaniciAdi.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // txtKullaniciAdi
             // 
-            this.txtKullaniciAdi.Location = new System.Drawing.Point(424, 117);
+            this.txtKullaniciAdi.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.txtKullaniciAdi.Location = new System.Drawing.Point(340, 151);
             this.txtKullaniciAdi.Name = "txtKullaniciAdi";
-            this.txtKullaniciAdi.Size = new System.Drawing.Size(100, 22);
+            this.txtKullaniciAdi.Size = new System.Drawing.Size(250, 22);
             this.txtKullaniciAdi.TabIndex = 2;
             // 
             // lblSifre
             // 
-            this.lblSifre.AutoSize = true;
-            this.lblSifre.Location = new System.Drawing.Point(335, 159);
+            this.lblSifre.AutoSize = false;
+            this.lblSifre.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.lblSifre.Location = new System.Drawing.Point(200, 200);
             this.lblSifre.Name = "lblSifre";
-            this.lblSifre.Size = new System.Drawing.Size(37, 16);
+            this.lblSifre.Size = new System.Drawing.Size(130, 30);
             this.lblSifre.TabIndex = 3;
             this.lblSifre.Text = "Şifre:";
+            this.lblSifre.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // txtSifre
             // 
-            this.txtSifre.Location = new System.Drawing.Point(424, 159);
+            this.txtSifre.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.txtSifre.Location = new System.Drawing.Point(340, 201);
             this.txtSifre.Name = "txtSifre";
             this.txtSifre.PasswordChar = '*';
-            this.txtSifre.Size = new System.Drawing.Size(100, 22);
+            this.txtSifre.Size = new System.Drawing.Size(250, 22);
             this.txtSifre.TabIndex = 4;
             // 
             // btnGiris
             // 
-            this.btnGiris.Location = new System.Drawing.Point(338, 219);
+            this.btnGiris.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.btnGiris.Location = new System.Drawing.Point(230, 275);
             this.btnGiris.Name = "btnGiris";
-            this.btnGiris.Size = new System.Drawing.Size(75, 23);
+            this.btnGiris.Size = new System.Drawing.Size(160, 45);
             this.btnGiris.TabIndex = 5;
             this.btnGiris.Text = "Giriş Yap";
             this.btnGiris.UseVisualStyleBackColor = true;
@@ -91,9 +100,10 @@
             // 
             // btn_Kayit
             // 
-            this.btn_Kayit.Location = new System.Drawing.Point(424, 219);
+            this.btn_Kayit.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.btn_Kayit.Location = new System.Drawing.Point(410, 275);
             this.btn_Kayit.Name = "btn_Kayit";
-            this.btn_Kayit.Size = new System.Drawing.Size(75, 23);
+            this.btn_Kayit.Size = new System.Drawing.Size(160, 45);
             this.btn_Kayit.TabIndex = 6;
             this.btn_Kayit.Text = "Kayıt Ol";
             this.btn_Kayit.UseVisualStyleBackColor = true;
@@ -111,8 +121,11 @@
             this.Controls.Add(this.txtKullaniciAdi);
             this.Controls.Add(this.lblKullaniciAdi);
             this.Controls.Add(this.lblBaslik);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Sizable;
+            this.MaximizeBox = true;
             this.Name = "FormGiris";
-            this.Text = "Form1";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "F1 Start - Giriş";
             this.Load += new System.EventHandler(this.Form1_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
