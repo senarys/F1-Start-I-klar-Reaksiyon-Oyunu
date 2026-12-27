@@ -47,7 +47,7 @@
             this.chartTepki.ChartAreas.Add(chartArea4);
             legend4.Name = "Legend1";
             this.chartTepki.Legends.Add(legend4);
-            this.chartTepki.Location = new System.Drawing.Point(12, 12);
+            this.chartTepki.Location = new System.Drawing.Point(11, 12);
             this.chartTepki.Name = "chartTepki";
             series4.ChartArea = "ChartArea1";
             series4.Legend = "Legend1";
@@ -59,37 +59,40 @@
             // 
             // lblOrtalama
             // 
-            this.lblOrtalama.AutoSize = true;
-            this.lblOrtalama.Location = new System.Drawing.Point(86, 367);
+            this.lblOrtalama.AutoSize = false;
+            this.lblOrtalama.Location = new System.Drawing.Point(12, 342);
             this.lblOrtalama.Name = "lblOrtalama";
-            this.lblOrtalama.Size = new System.Drawing.Size(74, 16);
+            this.lblOrtalama.Size = new System.Drawing.Size(286, 30);
             this.lblOrtalama.TabIndex = 1;
             this.lblOrtalama.Text = "Denemeler";
+            this.lblOrtalama.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // lblEnIyi
             // 
-            this.lblEnIyi.AutoSize = true;
-            this.lblEnIyi.Location = new System.Drawing.Point(222, 367);
+            this.lblEnIyi.AutoSize = false;
+            this.lblEnIyi.Location = new System.Drawing.Point(298, 342);
             this.lblEnIyi.Name = "lblEnIyi";
-            this.lblEnIyi.Size = new System.Drawing.Size(39, 16);
+            this.lblEnIyi.Size = new System.Drawing.Size(286, 30);
             this.lblEnIyi.TabIndex = 2;
             this.lblEnIyi.Text = "En İyi";
+            this.lblEnIyi.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // lblDenemeSayisi
             // 
-            this.lblDenemeSayisi.AutoSize = true;
-            this.lblDenemeSayisi.Location = new System.Drawing.Point(362, 367);
+            this.lblDenemeSayisi.AutoSize = false;
+            this.lblDenemeSayisi.Location = new System.Drawing.Point(584, 342);
             this.lblDenemeSayisi.Name = "lblDenemeSayisi";
-            this.lblDenemeSayisi.Size = new System.Drawing.Size(99, 16);
+            this.lblDenemeSayisi.Size = new System.Drawing.Size(286, 30);
             this.lblDenemeSayisi.TabIndex = 3;
             this.lblDenemeSayisi.Text = "Deneme Sayısı";
+            this.lblDenemeSayisi.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // cmbSeviye
             // 
             this.cmbSeviye.FormattingEnabled = true;
-            this.cmbSeviye.Location = new System.Drawing.Point(525, 367);
+            this.cmbSeviye.Location = new System.Drawing.Point(366, 380);
             this.cmbSeviye.Name = "cmbSeviye";
-            this.cmbSeviye.Size = new System.Drawing.Size(121, 24);
+            this.cmbSeviye.Size = new System.Drawing.Size(150, 24);
             this.cmbSeviye.TabIndex = 4;
             this.cmbSeviye.SelectedIndexChanged += new System.EventHandler(this.cmbSeviye_SelectedIndexChanged);
             // 
@@ -100,7 +103,7 @@
             this.dgvSkorlar.AllowUserToOrderColumns = true;
             this.dgvSkorlar.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvSkorlar.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvSkorlar.Location = new System.Drawing.Point(12, 420);
+            this.dgvSkorlar.Location = new System.Drawing.Point(11, 420);
             this.dgvSkorlar.Name = "dgvSkorlar";
             this.dgvSkorlar.ReadOnly = true;
             this.dgvSkorlar.RowHeadersWidth = 51;
@@ -114,6 +117,8 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(882, 653);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
             this.Controls.Add(this.dgvSkorlar);
             this.Controls.Add(this.cmbSeviye);
             this.Controls.Add(this.lblDenemeSayisi);
@@ -121,7 +126,8 @@
             this.Controls.Add(this.lblOrtalama);
             this.Controls.Add(this.chartTepki);
             this.Name = "FormIstatistik";
-            this.Text = "FormIstatistik";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "F1 Start - İstatistik";
             this.Load += new System.EventHandler(this.FormIstatistik_Load);
             ((System.ComponentModel.ISupportInitialize)(this.chartTepki)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvSkorlar)).EndInit();

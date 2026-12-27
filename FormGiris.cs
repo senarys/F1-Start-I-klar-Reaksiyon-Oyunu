@@ -17,6 +17,7 @@ namespace F1Start
         public FormGiris()
         {
             InitializeComponent();
+            Tema.Uygula(this);
         }
 
         private void Form1_Load(object sender, EventArgs e)

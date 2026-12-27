@@ -16,6 +16,7 @@ namespace F1Start
         public FormKayit()
         {
             InitializeComponent();
+            Tema.Uygula(this);
         }
 
         private void btnKayit_Click(object sender, EventArgs e)

@@ -43,48 +43,48 @@
             // pnlIsik1
             // 
             this.pnlIsik1.BackColor = System.Drawing.SystemColors.AppWorkspace;
-            this.pnlIsik1.Location = new System.Drawing.Point(120, 174);
+            this.pnlIsik1.Location = new System.Drawing.Point(104, 174);
             this.pnlIsik1.Name = "pnlIsik1";
-            this.pnlIsik1.Size = new System.Drawing.Size(99, 100);
+            this.pnlIsik1.Size = new System.Drawing.Size(100, 100);
             this.pnlIsik1.TabIndex = 0;
             // 
             // pnlIsik2
             // 
             this.pnlIsik2.BackColor = System.Drawing.SystemColors.AppWorkspace;
-            this.pnlIsik2.Location = new System.Drawing.Point(243, 174);
+            this.pnlIsik2.Location = new System.Drawing.Point(227, 174);
             this.pnlIsik2.Name = "pnlIsik2";
-            this.pnlIsik2.Size = new System.Drawing.Size(99, 100);
+            this.pnlIsik2.Size = new System.Drawing.Size(100, 100);
             this.pnlIsik2.TabIndex = 1;
             // 
             // pnlIsik3
             // 
             this.pnlIsik3.BackColor = System.Drawing.SystemColors.AppWorkspace;
-            this.pnlIsik3.Location = new System.Drawing.Point(365, 174);
+            this.pnlIsik3.Location = new System.Drawing.Point(350, 174);
             this.pnlIsik3.Name = "pnlIsik3";
-            this.pnlIsik3.Size = new System.Drawing.Size(99, 100);
+            this.pnlIsik3.Size = new System.Drawing.Size(100, 100);
             this.pnlIsik3.TabIndex = 2;
             // 
             // pnlIsik4
             // 
             this.pnlIsik4.BackColor = System.Drawing.SystemColors.AppWorkspace;
-            this.pnlIsik4.Location = new System.Drawing.Point(487, 174);
+            this.pnlIsik4.Location = new System.Drawing.Point(473, 174);
             this.pnlIsik4.Name = "pnlIsik4";
-            this.pnlIsik4.Size = new System.Drawing.Size(99, 100);
+            this.pnlIsik4.Size = new System.Drawing.Size(100, 100);
             this.pnlIsik4.TabIndex = 3;
             // 
             // pnlIsik5
             // 
             this.pnlIsik5.BackColor = System.Drawing.SystemColors.AppWorkspace;
-            this.pnlIsik5.Location = new System.Drawing.Point(613, 174);
+            this.pnlIsik5.Location = new System.Drawing.Point(596, 174);
             this.pnlIsik5.Name = "pnlIsik5";
-            this.pnlIsik5.Size = new System.Drawing.Size(99, 100);
+            this.pnlIsik5.Size = new System.Drawing.Size(100, 100);
             this.pnlIsik5.TabIndex = 4;
             // 
             // btnBaslat
             // 
-            this.btnBaslat.Location = new System.Drawing.Point(377, 306);
+            this.btnBaslat.Location = new System.Drawing.Point(300, 320);
             this.btnBaslat.Name = "btnBaslat";
-            this.btnBaslat.Size = new System.Drawing.Size(75, 23);
+            this.btnBaslat.Size = new System.Drawing.Size(200, 50);
             this.btnBaslat.TabIndex = 5;
             this.btnBaslat.Text = "BAŞLAT";
             this.btnBaslat.UseVisualStyleBackColor = true;
@@ -92,20 +92,21 @@
             // 
             // lblDurum
             // 
-            this.lblDurum.AutoSize = true;
+            this.lblDurum.AutoSize = false;
             this.lblDurum.BackColor = System.Drawing.Color.Crimson;
-            this.lblDurum.Location = new System.Drawing.Point(338, 50);
+            this.lblDurum.Location = new System.Drawing.Point(0, 35);
             this.lblDurum.Name = "lblDurum";
-            this.lblDurum.Size = new System.Drawing.Size(158, 16);
+            this.lblDurum.Size = new System.Drawing.Size(800, 50);
             this.lblDurum.TabIndex = 6;
             this.lblDurum.Text = "Başlamak için Starta bas!";
+            this.lblDurum.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // lblSonuc
             // 
             this.lblSonuc.BackColor = System.Drawing.Color.White;
-            this.lblSonuc.Location = new System.Drawing.Point(364, 82);
+            this.lblSonuc.Location = new System.Drawing.Point(0, 95);
             this.lblSonuc.Name = "lblSonuc";
-            this.lblSonuc.Size = new System.Drawing.Size(100, 23);
+            this.lblSonuc.Size = new System.Drawing.Size(800, 55);
             this.lblSonuc.TabIndex = 7;
             this.lblSonuc.Text = "Sonuç";
             this.lblSonuc.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -120,6 +121,8 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.WindowText;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
             this.Controls.Add(this.lblSonuc);
             this.Controls.Add(this.lblDurum);
             this.Controls.Add(this.btnBaslat);
@@ -130,6 +133,7 @@
             this.Controls.Add(this.pnlIsik1);
             this.KeyPreview = true;
             this.Name = "FormOyun";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Start Işıkları";
             this.Load += new System.EventHandler(this.FormOyun_Load);
             this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.FormOyun_KeyDown);

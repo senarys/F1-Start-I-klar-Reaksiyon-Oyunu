@@ -21,11 +21,12 @@ namespace F1Start
         public FormAnaMenu()
         {
             InitializeComponent();
+            Tema.Uygula(this);
         }
 
         private void FormAnaMenu_Load(object sender, EventArgs e)
         {
-            lblHosgeldin.Text = "Hoşgeldin" +" "+kullaniciAdi;
+            lblHosgeldin.Text = "Hoşgeldin" +" "+kullaniciAdi+",";
         }
 
         private void oturumuKapatToolStripMenuItem_Click(object sender, EventArgs e)

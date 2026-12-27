@@ -54,11 +54,22 @@ namespace F1Start
         public FormOyun()
         {
             InitializeComponent();
+            Tema.Uygula(this);
 
             isiklar = new Panel[]
             {
                 pnlIsik1,pnlIsik2,pnlIsik3,pnlIsik4,pnlIsik5
             };
+
+            // Işık panellerini yuvarlak yap
+            foreach (Panel p in isiklar)
+            {
+                using (var yol = new System.Drawing.Drawing2D.GraphicsPath())
+                {
+                    yol.AddEllipse(0, 0, p.Width, p.Height);
+                    p.Region = new Region(yol);
+                }
+            }
         }
 
 

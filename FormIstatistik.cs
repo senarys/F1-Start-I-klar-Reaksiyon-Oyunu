@@ -21,6 +21,7 @@ namespace F1Start
         public FormIstatistik()
         {
             InitializeComponent();
+            Tema.Uygula(this);
         }
 
         private void GrafikDoldur()
